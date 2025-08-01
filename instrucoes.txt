@@ -1,0 +1,16 @@
+# Exercício de Markdown
+
+Olá, aluno!
+
+Este é o seu primeiro exercício de Markdown. Siga as instruções abaixo para completá-lo:
+
+1.  **Crie um título de nível 2** com o texto "Minha Introdução".
+2.  **Escreva um parágrafo** sobre você, usando **negrito** para destacar seu nome e *itálico* para uma característica interessante.
+3.  **Crie uma lista não ordenada** com três itens, por exemplo, seus hobbies favoritos.
+4.  **Adicione um link** para o site do GitHub (https://github.com) com o texto "Visite o GitHub".
+5.  **Insira uma imagem** (você pode usar uma imagem de placeholder, como `https://via.placeholder.com/150` ou pedir para eles encontrarem uma imagem relevante).
+6.  **Crie um bloco de código** com um pequeno exemplo de código (pode ser "print('Olá, Mundo!')" em Python, por exemplo).
+
+Ao finalizar, faça um commit das suas alterações e suba para o seu repositório.
+
+Boa sorte!
